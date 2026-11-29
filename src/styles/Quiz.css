@@ -1,0 +1,277 @@
+.quiz-layout {
+  width: min(690px, 100%);
+  margin: 0 auto;
+}
+
+.quiz-topline {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.question-count {
+  color: #9ba3b1;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+}
+
+.question-count strong {
+  color: #353f53;
+  font-size: 16px;
+}
+
+.progress-track {
+  height: 6px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: #e8e9f1;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #8272eb, #5f50ce);
+  transition: width 250ms ease;
+}
+
+.question-card {
+  margin-top: 20px;
+  padding: 36px;
+  border: 1px solid #eceef4;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 15px 45px rgba(43, 51, 79, 0.06);
+}
+
+.category-pill {
+  display: inline-flex;
+  padding: 6px 10px;
+  border-radius: 7px;
+  background: #f2f0ff;
+  color: var(--purple);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.question-heading h1 {
+  margin: 17px 0 7px;
+  color: #252f43;
+  font-family: Manrope, sans-serif;
+  font-size: clamp(23px, 3.5vw, 30px);
+  font-weight: 700;
+  letter-spacing: -0.9px;
+  line-height: 1.35;
+}
+
+.question-heading p {
+  margin: 0;
+  color: #8c95a4;
+  font-size: 12px;
+}
+
+.options-list {
+  margin-top: 27px;
+  display: grid;
+  gap: 10px;
+}
+
+.option-button {
+  width: 100%;
+  min-height: 54px;
+  padding: 8px 14px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: 1px solid #e8eaf1;
+  border-radius: 11px;
+  background: #fff;
+  color: #525e72;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+  transition: border-color 150ms ease, background 150ms ease, transform 150ms ease;
+}
+
+.option-button:hover {
+  transform: translateY(-1px);
+  border-color: #bcb4f5;
+  background: #fbfaff;
+}
+
+.option-button.is-selected {
+  border-color: var(--purple);
+  background: #f6f4ff;
+  color: #5143bd;
+}
+
+.option-letter {
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #f4f5f8;
+  color: #8c95a4;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.is-selected .option-letter {
+  background: #e6e2ff;
+  color: var(--purple);
+}
+
+.option-check {
+  width: 18px;
+  margin-left: auto;
+  color: var(--purple);
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.quiz-navigation {
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.quiz-navigation .button {
+  min-height: 44px;
+  padding: 0 16px;
+  font-size: 12px;
+}
+
+.save-note {
+  color: #98a1af;
+  font-size: 10px;
+  text-align: center;
+}
+
+.results-layout {
+  width: min(760px, 100%);
+  margin: 0 auto;
+}
+
+.review-section {
+  margin-top: 46px;
+}
+
+.review-heading {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+}
+
+.review-heading h2 {
+  margin: 4px 0 0;
+  color: #273247;
+  font-family: Manrope, sans-serif;
+  font-size: 22px;
+  letter-spacing: -0.7px;
+}
+
+.review-count {
+  color: #909aaa;
+  font-size: 10px;
+}
+
+.review-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.review-card {
+  padding: 17px;
+  border: 1px solid #ebedf3;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.review-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.review-number {
+  color: #9aa2b1;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.review-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.status-correct {
+  color: #4a9d77;
+}
+
+.status-incorrect {
+  color: #d47772;
+}
+
+.review-card h3 {
+  margin: 13px 0 10px;
+  color: #354055;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.review-card p {
+  margin: 5px 0 0;
+  color: #8993a2;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.review-card p strong {
+  color: #515d70;
+  font-weight: 600;
+}
+
+.review-card p strong.unanswered {
+  color: #c47b77;
+}
+
+.review-card p.correct-answer strong {
+  color: #4a9d77;
+}
+
+@media (max-width: 580px) {
+  .question-card {
+    padding: 25px 19px;
+  }
+
+  .quiz-navigation {
+    flex-wrap: wrap;
+  }
+
+  .save-note {
+    order: 3;
+    width: 100%;
+  }
+
+  .quiz-navigation .button {
+    flex: 1;
+  }
+
+  .review-list {
+    grid-template-columns: 1fr;
+  }
+}
